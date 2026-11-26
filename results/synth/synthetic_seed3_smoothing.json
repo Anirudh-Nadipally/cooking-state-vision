@@ -1,0 +1,30 @@
+{
+ "frames": 144,
+ "true_state_switches": 11,
+ "methods": {
+  "raw per-frame": {
+   "frame_acc": 0.4236111111111111,
+   "state_switches": 46
+  },
+  "EMA a=0.3": {
+   "frame_acc": 0.5277777777777778,
+   "state_switches": 24
+  },
+  "EMA a=0.5": {
+   "frame_acc": 0.5,
+   "state_switches": 34
+  },
+  "majority w=5": {
+   "frame_acc": 0.4236111111111111,
+   "state_switches": 28
+  },
+  "EMA a=0.3 + hysteresis k=3": {
+   "frame_acc": 0.4583333333333333,
+   "state_switches": 14
+  },
+  "EMA a=0.5 + hysteresis k=2": {
+   "frame_acc": 0.4930555555555556,
+   "state_switches": 23
+  }
+ }
+}
