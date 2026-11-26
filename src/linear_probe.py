@@ -35,7 +35,7 @@ def main():
     train_s = time.time() - t0
     C, vacc, clf = best
     prob = clf.predict_proba(Xs[te]); pred = clf.classes_[prob.argmax(1)]
-    labels = list(clf.classes_)
+    labels = [str(c) for c in clf.classes_]
     mf1 = lambda a_, b_: f1_score(a_, b_, average="macro")
     res = {"backbone": a.backbone, "feature_dim": int(X.shape[1]), "C": C, "val_sweep": sweep, "val_acc": vacc,
            "test_acc": accuracy_score(y[te], pred), "test_acc_ci95": bootstrap_ci(y[te], pred, accuracy_score),
@@ -55,7 +55,7 @@ def main():
     # fold scaler into the linear layer: W' = W/sigma, b' = b - W' mu
     W = clf.coef_ / sc.scale_[None]; b = clf.intercept_ - W @ sc.mean_
     torch.save({"weight": torch.tensor(W, dtype=torch.float32), "bias": torch.tensor(b, dtype=torch.float32),
-                "labels": labels, "backbone": a.backbone}, f"results/head_{a.backbone}.pt")
+                "labels": labels, "backbone": a.backbone, "C": float(C)}, f"results/head_{a.backbone}.pt")
 
 if __name__ == "__main__":
     main()

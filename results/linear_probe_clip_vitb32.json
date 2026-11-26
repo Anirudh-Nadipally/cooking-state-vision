@@ -27,7 +27,7 @@
  "n_val": 786,
  "n_test": 802,
  "feature_extraction_seconds_all_images": 411.80400705337524,
- "probe_sweep_seconds": 34.98791193962097,
+ "probe_sweep_seconds": 8.528658866882324,
  "labels": [
   "browned",
   "burnt",
