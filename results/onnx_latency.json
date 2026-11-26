@@ -1,0 +1,26 @@
+{
+ "cpu": "Neoverse-V2",
+ "threads": 2,
+ "onnx_mb": 88.475139,
+ "onnx_int8_mb": 24.268109,
+ "max_abs_logit_diff_fp32": 4.798173904418945e-06,
+ "pytorch_fp32": {
+  "median_ms": 114.42451249990881,
+  "p90_ms": 118.3618692996788,
+  "n": 50
+ },
+ "onnxruntime_fp32": {
+  "median_ms": 128.87069199996404,
+  "p90_ms": 139.71721360021547,
+  "n": 50
+ },
+ "onnxruntime_int8_dynamic": {
+  "median_ms": 68.70048999985556,
+  "p90_ms": 71.5756895002869,
+  "n": 50
+ },
+ "test_n": 802,
+ "test_acc_onnx_fp32": 0.49625935162094764,
+ "test_acc_onnx_int8": 0.48877805486284287,
+ "int8_fp32_agreement": 0.8952618453865336
+}
