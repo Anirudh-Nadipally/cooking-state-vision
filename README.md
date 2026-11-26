@@ -15,7 +15,7 @@ Every number in this README comes from a file in `results/`, produced by the scr
 | CLIP ViT-B/32 zero-shot (no training) | 32.8% acc, macro-F1 0.306 |
 | ONNX export (DINOv2-S + head), batch 1, 2 threads | PyTorch fp32 114 ms; ONNX Runtime fp32 129 ms; **ORT dynamic int8 69 ms**, 24 MB, test acc 48.9% (vs 49.6% fp32) |
 | Temporal smoothing (5 synthetic videos built from test images) | EMA cuts state flips from 47.8 to 27.4 per video (true: 11), with no reliable accuracy gain (42.6% to 43.2%, std about 10 pts) |
-| Video track (EPIC-KITCHENS, 5 cooking actions, participant-disjoint) | see [Video track](#video-track-v-jepa-2-vs-dinov2--temporal-pooling) |
+| Video track (EPIC-KITCHENS-100, 5 cooking actions, 90 test clips from unseen kitchens) | **V-JEPA 2 ViT-L frozen + attentive probe: 61.8% +- 4.6** (macro-F1 0.613) vs best DINOv2 per-frame + pooling 50.0%; chance 20%. [Details](#video-track-v-jepa-2-vs-dinov2--temporal-pooling) |
 
 **The main lesson is about the labels, not the model.** In a quick single-rater check of 48 random test images, 11 labels were not supported by the image and 8 were ambiguous (details below). With labels like that, roughly 50% accuracy says more about the dataset than about DINOv2.
 
