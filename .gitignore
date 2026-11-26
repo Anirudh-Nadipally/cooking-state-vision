@@ -11,3 +11,8 @@ results/finetune_best.pt
 results/*.mp4
 __pycache__/
 .ipynb_checkpoints/
+results/synth/*.mp4
+data/demo_video/*.mp4
+data/epic/clip_list.txt
+data/epic/cut_clips.py
+data/epic/license.txt

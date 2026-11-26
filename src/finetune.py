@@ -1,7 +1,8 @@
 """End-to-end fine-tune of DINOv2 ViT-S/14 on the cooking-state split (intended for a GPU, e.g. Kaggle/Colab T4).
 
-Recipe: linear-probe init of the head (LP-FT, Kumar et al. 2022) is approximated by a
-short head-only warm-up, then all layers unfrozen with layer-wise lr decay, AdamW,
+Recipe: LP-FT (Kumar et al. 2022): the head is initialised from the val-tuned linear probe
+(results/head_dinov2_vits14.pt, scaler folded in; falls back to a short head-only warm-up if
+absent), then all layers are trained with layer-wise lr decay, AdamW,
 cosine schedule, RandomResizedCrop/flip/colour-jitter, label smoothing, AMP on CUDA.
 Model selection on val accuracy; test evaluated once at the end with the best checkpoint.
 
@@ -54,7 +55,8 @@ def evaluate(net, dl, dev):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--data", default="data"); ap.add_argument("--epochs", type=int, default=15)
-    ap.add_argument("--warmup_head_epochs", type=int, default=1)
+    ap.add_argument("--warmup_head_epochs", type=int, default=-1, help="-1: 0 if --init_head exists else 1")
+    ap.add_argument("--init_head", default="results/head_dinov2_vits14.pt")
     ap.add_argument("--bs", type=int, default=64); ap.add_argument("--lr", type=float, default=5e-5)
     ap.add_argument("--workers", type=int, default=2); ap.add_argument("--seed", type=int, default=0)
     ap.add_argument("--smoke", action="store_true", help="CPU smoke test: 96 train / 48 val / 48 test images, 1+1 epochs")
@@ -66,11 +68,20 @@ def main():
     sp = {s: [r for r in rows if r["split"] == s] for s in ["train", "val", "test"]}
     if a.smoke:
         rng = random.Random(0); sp = {s: rng.sample(v, n) for (s, v), n in zip(sp.items(), [96, 48, 48])}
-        a.epochs, a.warmup_head_epochs, a.bs = 2, 1, 16
+        a.epochs, a.bs = 2, 16
     mk = lambda s, tf, sh: DataLoader(DS(sp[s], labels, tf, a.data), a.bs, shuffle=sh, num_workers=a.workers,
                                       pin_memory=dev == "cuda", drop_last=sh and not a.smoke)
     dtr, dva, dte = mk("train", TRAIN_TF, True), mk("val", EVAL_TF, False), mk("test", EVAL_TF, False)
-    net = Net(len(labels)).to(dev)
+    net = Net(len(labels))
+    init = os.path.exists(a.init_head)
+    if init:
+        h = torch.load(a.init_head); assert list(h["labels"]) == labels, "label order mismatch"
+        with torch.no_grad(): net.h.weight.copy_(h["weight"]); net.h.bias.copy_(h["bias"])
+    if a.warmup_head_epochs < 0: a.warmup_head_epochs = 0 if init else 1
+    net = net.to(dev)
+    print(f"head init from linear probe: {init}; head-only warm-up epochs: {a.warmup_head_epochs}")
+    if init:  # sanity: before any training, val acc should match the linear probe's val acc
+        print({"epoch": -1, "val_acc_before_training": evaluate(net, dva, dev)})
     opt = torch.optim.AdamW(param_groups(net, a.lr), weight_decay=0.05)
     base = [g["lr"] for g in opt.param_groups]
     steps = a.epochs * len(dtr); scaler = torch.amp.GradScaler(enabled=dev == "cuda")

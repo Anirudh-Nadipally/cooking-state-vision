@@ -1,0 +1,40 @@
+{
+ "device": "cpu",
+ "gpu": null,
+ "smoke": true,
+ "n_train": 96,
+ "n_val": 48,
+ "n_test": 48,
+ "best_val_acc": 0.3333333333333333,
+ "test_acc": 0.3958333333333333,
+ "test_macro_f1": 0.33376322751322757,
+ "epochs": [
+  {
+   "epoch": 0,
+   "head_only": false,
+   "train_loss": 2.080377221107483,
+   "val_acc": 0.2916666666666667,
+   "val_f1": 0.22124819624819625,
+   "elapsed_s": 109.88645887374878
+  },
+  {
+   "epoch": 1,
+   "head_only": false,
+   "train_loss": 1.23485666513443,
+   "val_acc": 0.3333333333333333,
+   "val_f1": 0.2535353535353535,
+   "elapsed_s": 200.49183058738708
+  }
+ ],
+ "args": {
+  "data": "data",
+  "epochs": 2,
+  "warmup_head_epochs": 0,
+  "init_head": "results/head_dinov2_vits14.pt",
+  "bs": 16,
+  "lr": 5e-05,
+  "workers": 0,
+  "seed": 0,
+  "smoke": true
+ }
+}
