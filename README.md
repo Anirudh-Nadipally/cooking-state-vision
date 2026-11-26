@@ -150,7 +150,17 @@ The honest reading: **smoothing roughly halves the flicker, but it doesn't make 
 
 ## Video track: V-JEPA 2 vs DINOv2 + temporal pooling
 
-VIDEO_TRACK_PLACEHOLDER
+Frozen features + probes on 300 EPIC-KITCHENS-100 clips (5 actions: cut, stir_mix, pour, wash, scoop; 210 train / 90 test, split by participant so test kitchens are unseen; chance = 20%). Same clips, 16 frames each, CPU only.
+
+| features (frozen) | probe | test acc | test macro-F1 |
+|---|---|---|---|
+| V-JEPA 2 ViT-L (16 frames, 256px) | attentive probe (5 seeds) | 0.618 +- 0.046 | 0.613 +- 0.045 |
+| V-JEPA 2 ViT-L (16 frames, 256px) | linear, mean-pooled tokens | 0.567 | 0.561 |
+| DINOv2 ViT-S/14 per frame | linear, mean-pooled | 0.500 | 0.498 |
+| DINOv2 ViT-S/14 per frame | linear, [mean, std] over time | 0.478 | 0.473 |
+| DINOv2 ViT-S/14 per frame | attentive probe (5 seeds) | 0.460 +- 0.044 | 0.456 +- 0.041 |
+
+Reading: the video-native self-supervised model (V-JEPA 2) beats per-frame image features plus temporal pooling by about 12 points on unseen kitchens, which suggests motion matters for cooking actions. Caveats: only 90 test clips, so intervals are wide; V-JEPA 2 ViT-L is about 9x slower per clip than DINOv2-S on this CPU (14.7 s vs 1.7 s for 16 frames), so on-robot use would need a GPU/NPU, a smaller variant, or distillation. Full numbers: `results/video_probe_summary.md`, `results/video_probe.json`, confusion matrix `results/figures/confusion_video_probe.png`.
 
 ## 7. What did not run (yet)
 
