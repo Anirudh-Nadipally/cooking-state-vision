@@ -1,0 +1,11 @@
+torch>=2.3
+torchvision
+transformers>=4.53   # VJEPA2Model needs >=4.53
+opencv-python-headless
+onnx
+onnxruntime
+onnxscript
+scikit-learn
+matplotlib
+pillow
+numpy

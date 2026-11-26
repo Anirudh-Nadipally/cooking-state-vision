@@ -1,0 +1,13 @@
+data/images/
+data/epic/clips/
+data/epic/*.csv
+!data/epic/clips.csv
+data/splits.csv
+features/
+logs/
+results/*.onnx
+results/*.onnx.data
+results/finetune_best.pt
+results/*.mp4
+__pycache__/
+.ipynb_checkpoints/
