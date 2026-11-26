@@ -48,9 +48,10 @@ def main():
           f"macro-F1={res['test_macro_f1']:.4f} {res['test_macro_f1_ci95']}")
     print(classification_report(y[te], pred, digits=3))
     json.dump(res, open(f"results/linear_probe_{a.backbone}.json", "w"), indent=1)
-    with open(f"results/test_predictions_{a.backbone}.csv", "w") as f:
-        f.write("path,label,pred,conf\n")
-        for pth, t, p_, pr in zip(paths[te], y[te], pred, prob.max(1)): f.write(f"{pth},{t},{p_},{pr:.4f}\n")
+    import csv
+    with open(f"results/test_predictions_{a.backbone}.csv", "w", newline="") as f:
+        w = csv.writer(f); w.writerow(["path", "label", "pred", "conf"])
+        for pth, t, p_, pr in zip(paths[te], y[te], pred, prob.max(1)): w.writerow([pth, t, p_, f"{pr:.4f}"])
     # fold scaler into the linear layer: W' = W/sigma, b' = b - W' mu
     W = clf.coef_ / sc.scale_[None]; b = clf.intercept_ - W @ sc.mean_
     torch.save({"weight": torch.tensor(W, dtype=torch.float32), "bias": torch.tensor(b, dtype=torch.float32),

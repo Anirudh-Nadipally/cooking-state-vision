@@ -1,0 +1,25 @@
+{
+ "test_n": 802,
+ "test_acc": 0.327930174563591,
+ "test_macro_f1": 0.3060272939333224,
+ "templates": [
+  "a photo of {} food.",
+  "a close-up photo of {} food.",
+  "a photo of food that is {}.",
+  "a cooking photo of something {}."
+ ],
+ "class_names": {
+  "browned": "browned",
+  "burnt": "burnt",
+  "caramelized": "caramelized",
+  "cooked": "cooked",
+  "crushed": "crushed",
+  "diced": "diced",
+  "melted": "melted",
+  "peeled": "peeled",
+  "pureed_mashed": "pureed or mashed",
+  "raw": "raw",
+  "sliced": "sliced",
+  "whipped": "whipped"
+ }
+}

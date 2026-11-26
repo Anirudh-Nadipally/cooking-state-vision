@@ -48,13 +48,14 @@ def main():
     if a.limit: rows = rows[:a.limit]
     sharded = bool(a.end)
     if sharded: rows = rows[a.start:a.end]
-    model, fwd = load_backbone(a.backbone)
+    dev = "cuda" if torch.cuda.is_available() else "cpu"
+    model, fwd = load_backbone(a.backbone); model.to(dev)
     tf = make_tf(NORMS[a.backbone])
     feats, keep, bad = [], [], []
     t0 = time.time(); batch, brow = [], []
     def flush():
         with torch.inference_mode():
-            feats.append(fwd(torch.stack(batch)).float().numpy())
+            feats.append(fwd(torch.stack(batch).to(dev)).float().cpu().numpy())
         keep.extend(brow); batch.clear(); brow.clear()
     for r in rows:
         try:

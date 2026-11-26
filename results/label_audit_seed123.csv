@@ -1,0 +1,49 @@
+idx,path,label,noun,audit
+0,images/browned/meat__10987453_a7aa09598a_z.jpg,browned,meat,ok
+1,images/crushed/nut__honey_nut_brownies-6.jpg,crushed,nut,"not_supported: brownies, not crushed nuts"
+2,images/burnt/pizza__4836462339_32a1c8aa2b_z.jpg,burnt,pizza,ok
+3,images/whipped/potato__thumb_600.jpg,whipped,potato,ok
+4,images/melted/sugar__melted+sugar+poured+into+pie+plate.jpg,melted,sugar,ok
+5,images/crushed/chocolate__depositphotos_13729446-crushed-chocolate-shavings-pile.jpg,crushed,chocolate,ok
+6,images/caramelized/fish__9488b9b370458c9efe0477bd67256443.jpg,caramelized,fish,ok
+7,images/browned/meat__browned-meat-with-spice.jpg,browned,meat,ok
+8,images/diced/fruit__cf8bece23ba4b69b9ec07185029b4599.jpg,diced,fruit,ok
+9,images/pureed_mashed/paste__4280471051_254c8b0a79_o.jpg,pureed_mashed,paste,"not_supported: skewers on grill, no puree"
+10,images/pureed_mashed/fish__Katong_otak_otak.jpg,pureed_mashed,fish,"not_supported: leaf-wrapped fish, no puree"
+11,images/diced/tomato__b698a599e75de3ba21b2003227c14c67.jpg,diced,tomato,"ambiguous: chickpea dish, tomato not clearly diced"
+12,images/diced/beef__100_0607.jpg,diced,beef,ok
+13,images/caramelized/fruit__210.jpg,caramelized,fruit,ok
+14,images/caramelized/chicken__caramel-chicken-2.jpg,caramelized,chicken,ok
+15,images/diced/pear__cooked-diced-pear.jpg,diced,pear,ok
+16,images/pureed_mashed/fruit__P9163101-001.jpg,pureed_mashed,fruit,ambiguous: liquid in pot
+17,images/diced/pear__9dcac48536d33a54922c05242b53dc46.jpg,diced,pear,ok
+18,images/sliced/potato__SDC19482.jpg,sliced,potato,ambiguous: looks like sliced banana/plantain
+19,images/cooked/meat__cooked-meat.jpg,cooked,meat,ok
+20,images/caramelized/pear__IMG_1827.jpg,caramelized,pear,ok
+21,images/browned/butter__browned-butter-banana-bread-brownies1.jpg,browned,butter,"not_supported: cake slice; 'browned butter' is an ingredient, not visible"
+22,images/peeled/persimmon__541955327_924.jpg,peeled,persimmon,not_supported: persimmons not peeled
+23,images/whipped/chocolate__e771809781f4658bedb0cbb413790962.jpg,whipped,chocolate,ok
+24,images/raw/seafood__photo_2.jpg,raw,seafood,ok
+25,images/diced/beef__grand-reserve-english-diced-beef-casserole-steak-p51-82_zoom.jpg,diced,beef,ok
+26,images/burnt/sugar__4118388758_9119ecbcf9.jpg,burnt,sugar,not_supported: 'burnt sugar cake' - plain cake
+27,images/browned/meat__2e543a50429786bb15a0ad36b960a62d.jpg,browned,meat,"not_supported: baked pasta with cheese, no meat visible"
+28,images/diced/pear__0ee70eebcdee21335a7812710a7fd7b8.jpg,diced,pear,ok
+29,images/sliced/cake__13914648720_892db3a9e8_z.jpg,sliced,cake,"ambiguous: cake being cut, not a sliced state"
+30,images/peeled/lemon__LemonPeel.jpg,peeled,lemon,ok
+31,images/caramelized/fruit__9b9ae75cebbbd617c2c762a7fa210f76.jpg,caramelized,fruit,"not_supported: fresh fruit bowl, not caramelized"
+32,images/browned/cheese__20140413-154830.jpg,browned,cheese,"ambiguous: cheese on dish, browning unclear"
+33,images/burnt/butter__3693093957_85ebb00793.jpg,burnt,butter,"ambiguous: butter foaming, browned rather than burnt"
+34,images/sliced/meat__sliced-meat-sausage-vegetables-10266254.jpg,sliced,meat,ok
+35,images/caramelized/apple__IMG_7862edtext.jpg,caramelized,apple,"not_supported: mille-feuille, apple not visible"
+36,images/caramelized/fruit__51.jpg,caramelized,fruit,ok
+37,images/browned/butter__brownedbutter-1024x768.jpg,browned,butter,ok
+38,images/crushed/lemon__9855f2a6409c68e399515853676ada55.jpg,crushed,lemon,"not_supported: fried balls in bowl, no crushed lemon"
+39,images/peeled/lemon__Lemon-and-sage.jpg,peeled,lemon,ambiguous: candied peel strips
+40,images/pureed_mashed/meat__8105908263_711652b022_z.jpg,pureed_mashed,meat,ok
+41,images/pureed_mashed/vegetable__Maple-Parnsips-and-Carrot-Mash-4.jpg,pureed_mashed,vegetable,ok
+42,images/crushed/candy__crushed-candy-chips-red-133853-mm.jpg,crushed,candy,ok
+43,images/peeled/apple__P1060540.jpg,peeled,apple,ok
+44,images/browned/pie__img_8497.jpg,browned,pie,ok
+45,images/crushed/potato__9578095937_8da3d5c385_z.jpg,crushed,potato,"ambiguous: salad, crushed potato not evident"
+46,images/diced/potato__bef2d9e82f65da097e767fb18b94475a.jpg,diced,potato,ok
+47,images/pureed_mashed/bean__Mashed-beans.jpg,pureed_mashed,bean,"not_supported: whole beans/spices in colander, not pureed"
