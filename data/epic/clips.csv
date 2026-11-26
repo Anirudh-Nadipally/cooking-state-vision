@@ -1,0 +1,301 @@
+path,label,split,participant,narration
+clips/P04/P04_113_507.mp4,cut,train,P04,score dough
+clips/P28/P28_103_194.mp4,cut,train,P28,chop garlic
+clips/P35/P35_104_716.mp4,cut,train,P35,cut cling film
+clips/P37/P37_102_85.mp4,cut,train,P37,chop carrots
+clips/P30/P30_107_335.mp4,cut,train,P30,chop mushroom
+clips/P23/P23_102_274.mp4,cut,train,P23,cut garlic
+clips/P30/P30_107_626.mp4,cut,train,P30,cut pak choi leaves
+clips/P04/P04_109_520.mp4,cut,train,P04,slice tofu
+clips/P37/P37_102_61.mp4,cut,train,P37,dice carrots
+clips/P37/P37_102_140.mp4,cut,train,P37,cut carrots
+clips/P30/P30_107_265.mp4,cut,train,P30,cut pepper pieces
+clips/P04/P04_109_135.mp4,cut,train,P04,slice cucumber
+clips/P04/P04_107_71.mp4,cut,train,P04,cut greaseproof paper
+clips/P01/P01_105_519.mp4,cut,train,P01,slice mushroom
+clips/P04/P04_109_59.mp4,cut,train,P04,slice piece of carrot
+clips/P04/P04_107_96.mp4,cut,train,P04,cut greaseproof paper
+clips/P04/P04_109_522.mp4,cut,train,P04,slice tofu
+clips/P37/P37_102_112.mp4,cut,train,P37,cut carrots
+clips/P09/P09_104_58.mp4,cut,train,P09,cut cheese
+clips/P04/P04_121_50.mp4,cut,train,P04,cut cheese curd
+clips/P03/P03_109_349.mp4,cut,train,P03,slice cheese
+clips/P03/P03_117_243.mp4,cut,train,P03,slice sandwich into two
+clips/P30/P30_107_627.mp4,cut,train,P30,slice pak choi leaf
+clips/P22/P22_111_297.mp4,cut,train,P22,cut olive
+clips/P28/P28_101_42.mp4,cut,train,P28,cut garlic
+clips/P22/P22_104_74.mp4,cut,train,P22,cut olive
+clips/P11/P11_105_69.mp4,cut,train,P11,slice onion
+clips/P25/P25_106_92.mp4,cut,train,P25,cut package
+clips/P01/P01_109_227.mp4,cut,train,P01,cut onion
+clips/P03/P03_109_347.mp4,cut,train,P03,slice cheese
+clips/P01/P01_105_358.mp4,cut,train,P01,cut pak choi
+clips/P04/P04_121_13.mp4,cut,train,P04,cut cheese with knife
+clips/P01/P01_105_110.mp4,cut,train,P01,dice courgette
+clips/P04/P04_107_83.mp4,cut,train,P04,cut greaseproof paper
+clips/P11/P11_107_20.mp4,cut,train,P11,cut pizza
+clips/P01/P01_105_506.mp4,cut,train,P01,slice mushroom
+clips/P22/P22_111_287.mp4,cut,train,P22,cut olive
+clips/P23/P23_102_153.mp4,cut,train,P23,cut green chilli
+clips/P03/P03_109_372.mp4,cut,train,P03,cut sandwiches in half
+clips/P30/P30_107_341.mp4,cut,train,P30,chop mushroom
+clips/P30/P30_111_398.mp4,cut,train,P30,chop pepper piece
+clips/P30/P30_107_354.mp4,cut,train,P30,chop mushroom
+clips/P02/P02_121_27.mp4,cut,test,P02,cut baking paper
+clips/P27/P27_103_80.mp4,cut,test,P27,cut butter
+clips/P02/P02_132_53.mp4,cut,test,P02,cut chocolate piece
+clips/P02/P02_129_81.mp4,cut,test,P02,cut cherry tomato in half
+clips/P26/P26_104_43.mp4,cut,test,P26,cut mozzarella
+clips/P26/P26_104_50.mp4,cut,test,P26,cut paper
+clips/P06/P06_104_19.mp4,cut,test,P06,cut sweet potato
+clips/P27/P27_105_199.mp4,cut,test,P27,cut mozzarella
+clips/P02/P02_129_75.mp4,cut,test,P02,cut cherry tomato in half
+clips/P02/P02_122_66.mp4,cut,test,P02,cut pepper
+clips/P02/P02_109_35.mp4,cut,test,P02,cut onion end
+clips/P26/P26_119_109.mp4,cut,test,P26,cut tomato
+clips/P06/P06_107_46.mp4,cut,test,P06,chop onion
+clips/P02/P02_132_52.mp4,cut,test,P02,cut chocolate piece
+clips/P06/P06_108_51.mp4,cut,test,P06,chop olives
+clips/P02/P02_132_42.mp4,cut,test,P02,cut chocolate piece
+clips/P02/P02_109_91.mp4,cut,test,P02,cut garlic
+clips/P06/P06_108_33.mp4,cut,test,P06,cut packet
+clips/P35/P35_103_7.mp4,stir_mix,train,P35,stir peas
+clips/P35/P35_104_511.mp4,stir_mix,train,P35,stir pesto
+clips/P01/P01_109_650.mp4,stir_mix,train,P01,stir eggs
+clips/P35/P35_104_520.mp4,stir_mix,train,P35,stir pasta
+clips/P04/P04_116_47.mp4,stir_mix,train,P04,stir egg in pan using spatula
+clips/P04/P04_110_296.mp4,stir_mix,train,P04,stir sauce with spoon
+clips/P04/P04_101_120.mp4,stir_mix,train,P04,stir yoghurt
+clips/P03/P03_112_1.mp4,stir_mix,train,P03,stir chilli
+clips/P03/P03_121_1.mp4,stir_mix,train,P03,stir melting butter in large bowl
+clips/P04/P04_110_291.mp4,stir_mix,train,P04,stir sauce
+clips/P25/P25_104_85.mp4,stir_mix,train,P25,stir sauce
+clips/P25/P25_104_51.mp4,stir_mix,train,P25,stir onion
+clips/P04/P04_119_250.mp4,stir_mix,train,P04,stir mixture in ramekin with spoon
+clips/P04/P04_116_181.mp4,stir_mix,train,P04,stir egg in pan using spatula
+clips/P25/P25_104_219.mp4,stir_mix,train,P25,stir pasta
+clips/P01/P01_109_692.mp4,stir_mix,train,P01,stir omelet
+clips/P04/P04_121_45.mp4,stir_mix,train,P04,stir cheese curds with spatula
+clips/P23/P23_102_331.mp4,stir_mix,train,P23,mix curry
+clips/P25/P25_106_112.mp4,stir_mix,train,P25,stir eggs
+clips/P35/P35_105_411.mp4,stir_mix,train,P35,stir meat
+clips/P03/P03_112_133.mp4,stir_mix,train,P03,stir chilli
+clips/P25/P25_104_224.mp4,stir_mix,train,P25,stir pasta
+clips/P35/P35_104_291.mp4,stir_mix,train,P35,stir pasta
+clips/P22/P22_117_313.mp4,stir_mix,train,P22,stir courgettes
+clips/P03/P03_123_1.mp4,stir_mix,train,P03,stir lemon curd
+clips/P25/P25_104_260.mp4,stir_mix,train,P25,stir pasta
+clips/P25/P25_104_98.mp4,stir_mix,train,P25,stir sauce
+clips/P25/P25_104_167.mp4,stir_mix,train,P25,stir pasta
+clips/P04/P04_120_8.mp4,stir_mix,train,P04,stir mixture in ramekin with teaspoon
+clips/P22/P22_107_133.mp4,stir_mix,train,P22,stir mixture
+clips/P01/P01_109_458.mp4,stir_mix,train,P01,stir potatoes
+clips/P04/P04_121_186.mp4,stir_mix,train,P04,stir cheese curds in pan with spatula
+clips/P25/P25_104_250.mp4,stir_mix,train,P25,stir pasta
+clips/P22/P22_104_134.mp4,stir_mix,train,P22,stir salad
+clips/P23/P23_101_261.mp4,stir_mix,train,P23,mix curry
+clips/P22/P22_117_311.mp4,stir_mix,train,P22,stir courgettes
+clips/P28/P28_111_143.mp4,stir_mix,train,P28,stir oats
+clips/P35/P35_105_365.mp4,stir_mix,train,P35,stir mushrooms
+clips/P03/P03_123_19.mp4,stir_mix,train,P03,stir lemon curd
+clips/P28/P28_111_3.mp4,stir_mix,train,P28,stir oats
+clips/P04/P04_116_30.mp4,stir_mix,train,P04,stir egg in pan using spatula
+clips/P23/P23_102_566.mp4,stir_mix,train,P23,mix curry
+clips/P02/P02_120_152.mp4,stir_mix,test,P02,blend ingredients
+clips/P02/P02_122_114.mp4,stir_mix,test,P02,mix eggs with pepper using fork
+clips/P06/P06_102_59.mp4,stir_mix,test,P06,mix dough
+clips/P02/P02_120_65.mp4,stir_mix,test,P02,stir mixture
+clips/P02/P02_120_29.mp4,stir_mix,test,P02,mix egg with mixture and stir
+clips/P02/P02_122_83.mp4,stir_mix,test,P02,whisk eggs using fork in plate
+clips/P02/P02_104_117.mp4,stir_mix,test,P02,stir pasta
+clips/P06/P06_101_189.mp4,stir_mix,test,P06,stir pan
+clips/P02/P02_109_134.mp4,stir_mix,test,P02,stir onion and garlic in pan using wooden spoon
+clips/P12/P12_101_351.mp4,stir_mix,test,P12,stir meat and onions in saucepan using spoon
+clips/P06/P06_101_135.mp4,stir_mix,test,P06,stir pan
+clips/P26/P26_107_21.mp4,stir_mix,test,P26,stir
+clips/P02/P02_123_126.mp4,stir_mix,test,P02,stir mixture in pan
+clips/P02/P02_123_119.mp4,stir_mix,test,P02,stir mixture in pan
+clips/P02/P02_124_75.mp4,stir_mix,test,P02,stir coffee
+clips/P06/P06_101_95.mp4,stir_mix,test,P06,stir pan
+clips/P27/P27_105_119.mp4,stir_mix,test,P27,stir coffee
+clips/P02/P02_130_240.mp4,stir_mix,test,P02,stir butter and cocoa powder
+clips/P22/P22_113_61.mp4,pour,train,P22,pour oil
+clips/P04/P04_120_5.mp4,pour,train,P04,pour water from spoon into ramekin
+clips/P23/P23_102_53.mp4,pour,train,P23,pour lentils
+clips/P25/P25_107_75.mp4,pour,train,P25,pour salt
+clips/P22/P22_111_386.mp4,pour,train,P22,pour pepper
+clips/P03/P03_116_11.mp4,pour,train,P03,pour water from bottle
+clips/P35/P35_108_494.mp4,pour,train,P35,pour washing up liquid
+clips/P35/P35_105_425.mp4,pour,train,P35,pour mushrooms
+clips/P22/P22_111_399.mp4,pour,train,P22,pour oil
+clips/P01/P01_107_41.mp4,pour,train,P01,pour water into bottle
+clips/P35/P35_105_424.mp4,pour,train,P35,pour mushrooms
+clips/P23/P23_102_327.mp4,pour,train,P23,pour water
+clips/P30/P30_107_923.mp4,pour,train,P30,pour water into glass
+clips/P28/P28_110_30.mp4,pour,train,P28,pour softener in washing machine
+clips/P04/P04_114_34.mp4,pour,train,P04,pour water from kettle into aeropress
+clips/P22/P22_107_69.mp4,pour,train,P22,pour water
+clips/P04/P04_119_248.mp4,pour,train,P04,pour water from kettle into spoon
+clips/P35/P35_104_141.mp4,pour,train,P35,pour washing up liquid
+clips/P35/P35_104_558.mp4,pour,train,P35,pour pasta
+clips/P35/P35_105_410.mp4,pour,train,P35,pour mushrooms
+clips/P37/P37_101_22.mp4,pour,train,P37,pour out wastewater from pot
+clips/P25/P25_107_263.mp4,pour,train,P25,pour salt
+clips/P30/P30_111_224.mp4,pour,train,P30,pour herbs into passata mixture
+clips/P30/P30_107_456.mp4,pour,train,P30,pour soy sauce into bowl
+clips/P22/P22_112_105.mp4,pour,train,P22,pour water
+clips/P25/P25_107_149.mp4,pour,train,P25,pour salt
+clips/P28/P28_103_170.mp4,pour,train,P28,pour green beans in pot
+clips/P22/P22_107_64.mp4,pour,train,P22,pour water
+clips/P35/P35_104_240.mp4,pour,train,P35,pour salt
+clips/P07/P07_113_136.mp4,pour,train,P07,pour salt onto rice
+clips/P22/P22_101_54.mp4,pour,train,P22,pour water
+clips/P11/P11_101_30.mp4,pour,train,P11,pour water into pot
+clips/P23/P23_102_316.mp4,pour,train,P23,pour water
+clips/P22/P22_111_229.mp4,pour,train,P22,pour tomatoes
+clips/P07/P07_110_41.mp4,pour,train,P07,pour syrup into glass
+clips/P28/P28_103_163.mp4,pour,train,P28,pour vegetable in pot
+clips/P22/P22_101_128.mp4,pour,train,P22,pour cereals
+clips/P28/P28_102_50.mp4,pour,train,P28,pour water
+clips/P35/P35_103_11.mp4,pour,train,P35,pour salt
+clips/P35/P35_104_540.mp4,pour,train,P35,pour pasta
+clips/P01/P01_105_758.mp4,pour,train,P01,pour noodles into wok
+clips/P35/P35_103_132.mp4,pour,train,P35,pour washing up liquid
+clips/P06/P06_101_331.mp4,pour,test,P06,pour salt into hand
+clips/P12/P12_103_61.mp4,pour,test,P12,pour down crushed crackers into bowl from plate
+clips/P02/P02_108_155.mp4,pour,test,P02,pour oil from bottle into spoon
+clips/P02/P02_102_66.mp4,pour,test,P02,pour oil in tupperware
+clips/P26/P26_106_8.mp4,pour,test,P26,pour salt
+clips/P06/P06_101_208.mp4,pour,test,P06,pour beans into colander
+clips/P27/P27_103_204.mp4,pour,test,P27,pour flour
+clips/P02/P02_124_33.mp4,pour,test,P02,pour liquid from bottle into cover
+clips/P02/P02_130_104.mp4,pour,test,P02,pour biscuits from glass into bowl
+clips/P02/P02_122_146.mp4,pour,test,P02,pour more oil from bottle into pan
+clips/P02/P02_123_109.mp4,pour,test,P02,pour pistachio from bag into pan
+clips/P02/P02_129_442.mp4,pour,test,P02,pour biscuits in food processor
+clips/P02/P02_124_32.mp4,pour,test,P02,pour liquid from cover into compartment
+clips/P12/P12_101_245.mp4,pour,test,P12,pour water into frying pan with meat
+clips/P02/P02_108_125.mp4,pour,test,P02,pour hot water from kettle into glass
+clips/P06/P06_106_15.mp4,pour,test,P06,pour water out of pan
+clips/P02/P02_130_87.mp4,pour,test,P02,pour biscuits from packaging into food processor
+clips/P02/P02_135_29.mp4,pour,test,P02,pour milk from bottle into mug
+clips/P35/P35_104_32.mp4,wash,train,P35,wash container
+clips/P01/P01_106_65.mp4,wash,train,P01,lather spoon
+clips/P35/P35_108_615.mp4,wash,train,P35,rinse sponge
+clips/P22/P22_110_190.mp4,wash,train,P22,rinse sponge
+clips/P30/P30_111_628.mp4,wash,train,P30,rinse chopping board
+clips/P22/P22_108_98.mp4,wash,train,P22,rinse hands
+clips/P30/P30_107_886.mp4,wash,train,P30,wipe surface
+clips/P03/P03_117_147.mp4,wash,train,P03,rinse washing up bowl
+clips/P35/P35_105_46.mp4,wash,train,P35,rinse hands
+clips/P22/P22_109_469.mp4,wash,train,P22,wash sink
+clips/P03/P03_109_86.mp4,wash,train,P03,rinse sieve
+clips/P01/P01_102_96.mp4,wash,train,P01,wipe surface
+clips/P22/P22_103_122.mp4,wash,train,P22,wash tongs
+clips/P03/P03_109_189.mp4,wash,train,P03,wash glass
+clips/P22/P22_116_159.mp4,wash,train,P22,rinse cutting board
+clips/P03/P03_123_64.mp4,wash,train,P03,wipe oven mitt with serviette
+clips/P22/P22_103_191.mp4,wash,train,P22,rinse knife
+clips/P35/P35_105_244.mp4,wash,train,P35,lather knife
+clips/P35/P35_108_209.mp4,wash,train,P35,lather spoon
+clips/P22/P22_113_38.mp4,wash,train,P22,rinse spoon rest
+clips/P22/P22_116_202.mp4,wash,train,P22,rinse sponge
+clips/P25/P25_107_126.mp4,wash,train,P25,wash hands
+clips/P25/P25_107_327.mp4,wash,train,P25,wash hands
+clips/P04/P04_107_284.mp4,wash,train,P04,wipe pastry brush on side of ramekin
+clips/P30/P30_108_173.mp4,wash,train,P30,wipe surface
+clips/P07/P07_110_65.mp4,wash,train,P07,clean kitchen counter
+clips/P03/P03_109_84.mp4,wash,train,P03,rinse sieve
+clips/P28/P28_111_116.mp4,wash,train,P28,rinse plate
+clips/P22/P22_113_40.mp4,wash,train,P22,rinse hands
+clips/P03/P03_111_18.mp4,wash,train,P03,rinse tupperware
+clips/P03/P03_119_70.mp4,wash,train,P03,wash plate
+clips/P22/P22_116_76.mp4,wash,train,P22,rinse bowl
+clips/P35/P35_104_198.mp4,wash,train,P35,rinse glass
+clips/P22/P22_116_51.mp4,wash,train,P22,clean counter top
+clips/P28/P28_102_18.mp4,wash,train,P28,rinse plate
+clips/P03/P03_109_246.mp4,wash,train,P03,wipe around sink
+clips/P03/P03_109_144.mp4,wash,train,P03,wash saucer
+clips/P23/P23_102_242.mp4,wash,train,P23,wash cloth
+clips/P22/P22_103_319.mp4,wash,train,P22,wash sink
+clips/P22/P22_103_58.mp4,wash,train,P22,rinse sponge
+clips/P22/P22_109_367.mp4,wash,train,P22,wash burner cap
+clips/P22/P22_113_44.mp4,wash,train,P22,lather sponge
+clips/P27/P27_101_165.mp4,wash,test,P27,wash glass
+clips/P27/P27_101_113.mp4,wash,test,P27,wash glass
+clips/P02/P02_113_134.mp4,wash,test,P02,sponge spoon
+clips/P12/P12_104_271.mp4,wash,test,P12,clean bowl using paper
+clips/P27/P27_103_493.mp4,wash,test,P27,wash plate
+clips/P26/P26_118_58.mp4,wash,test,P26,rinse knife
+clips/P27/P27_101_127.mp4,wash,test,P27,wash glass
+clips/P26/P26_118_36.mp4,wash,test,P26,rinse spatula
+clips/P26/P26_103_125.mp4,wash,test,P26,rinse sponge
+clips/P27/P27_103_450.mp4,wash,test,P27,rinse bottle
+clips/P26/P26_124_75.mp4,wash,test,P26,rinse cutting board
+clips/P02/P02_108_279.mp4,wash,test,P02,rinse spoon
+clips/P27/P27_104_211.mp4,wash,test,P27,wash knife
+clips/P26/P26_111_35.mp4,wash,test,P26,rinse lid
+clips/P26/P26_118_63.mp4,wash,test,P26,rinse fork
+clips/P02/P02_131_129.mp4,wash,test,P02,rinse spoon
+clips/P27/P27_101_248.mp4,wash,test,P27,wash fork
+clips/P27/P27_101_377.mp4,wash,test,P27,wash sponge
+clips/P30/P30_111_431.mp4,scoop,train,P30,spoon passata mixture onto pizza
+clips/P03/P03_113_42.mp4,scoop,train,P03,spoon chilli onto plate
+clips/P03/P03_123_42.mp4,scoop,train,P03,ladle lemon curd into clip top jar
+clips/P37/P37_101_370.mp4,scoop,train,P37,shovel up onions
+clips/P28/P28_104_171.mp4,scoop,train,P28,scoop food
+clips/P28/P28_105_9.mp4,scoop,train,P28,scoop food
+clips/P03/P03_113_38.mp4,scoop,train,P03,spoon chilli onto plate
+clips/P04/P04_121_538.mp4,scoop,train,P04,scoop salt out of bag
+clips/P01/P01_106_29.mp4,scoop,train,P01,spoon food
+clips/P37/P37_101_372.mp4,scoop,train,P37,shovel up onions
+clips/P04/P04_120_93.mp4,scoop,train,P04,scoop milk cream out of milk bottle using end of teaspoon
+clips/P30/P30_107_568.mp4,scoop,train,P30,spoon mixture into pan
+clips/P03/P03_123_53.mp4,scoop,train,P03,ladle lemon curd into clip top jar
+clips/P28/P28_105_24.mp4,scoop,train,P28,scoop food
+clips/P04/P04_101_42.mp4,scoop,train,P04,spoon flour into tub
+clips/P04/P04_121_546.mp4,scoop,train,P04,scoop salt out of bag
+clips/P28/P28_105_16.mp4,scoop,train,P28,scoop food
+clips/P04/P04_117_98.mp4,scoop,train,P04,scoop butter out of tub using knife
+clips/P37/P37_102_75.mp4,scoop,train,P37,shovel up carrots
+clips/P30/P30_108_197.mp4,scoop,train,P30,scoop tea
+clips/P04/P04_104_19.mp4,scoop,train,P04,scoop starter into bowl
+clips/P04/P04_101_121.mp4,scoop,train,P04,spoon yoghurt into bowl
+clips/P28/P28_104_165.mp4,scoop,train,P28,scoop food
+clips/P28/P28_105_22.mp4,scoop,train,P28,scoop food
+clips/P28/P28_105_7.mp4,scoop,train,P28,scoop food
+clips/P37/P37_101_310.mp4,scoop,train,P37,shovel up smashed garlic
+clips/P04/P04_116_208.mp4,scoop,train,P04,scoop butter out of tub using knife
+clips/P37/P37_101_140.mp4,scoop,train,P37,shovel up cucumbers
+clips/P01/P01_109_182.mp4,scoop,train,P01,scoop salt
+clips/P03/P03_123_43.mp4,scoop,train,P03,ladle lemon curd into clip top jar
+clips/P30/P30_111_429.mp4,scoop,train,P30,spoon passata onto pizza base
+clips/P03/P03_123_57.mp4,scoop,train,P03,ladle lemon curd into clip top jar
+clips/P37/P37_101_350.mp4,scoop,train,P37,shovel up sliced cucumbers
+clips/P04/P04_121_365.mp4,scoop,train,P04,scoop whey using spatulas
+clips/P28/P28_104_179.mp4,scoop,train,P28,scoop liquid
+clips/P04/P04_101_44.mp4,scoop,train,P04,spoon flour into tub
+clips/P04/P04_101_48.mp4,scoop,train,P04,spoon flour into tub
+clips/P30/P30_107_911.mp4,scoop,train,P30,spoon mixture onto plate
+clips/P03/P03_123_55.mp4,scoop,train,P03,ladle lemon curd into clip top jar
+clips/P04/P04_117_151.mp4,scoop,train,P04,scoop eggs out of saucepan
+clips/P03/P03_123_45.mp4,scoop,train,P03,ladle lemon curd into clip top jar
+clips/P01/P01_105_767.mp4,scoop,train,P01,spoon food
+clips/P12/P12_105_22.mp4,scoop,test,P12,scoop up soup into mug from saucepan
+clips/P12/P12_105_10.mp4,scoop,test,P12,scoop up soup into mug from saucepan
+clips/P02/P02_133_17.mp4,scoop,test,P02,scoop yoghurt from pot using spoon
+clips/P02/P02_126_52.mp4,scoop,test,P02,scoop yoghurt using spoon
+clips/P02/P02_135_89.mp4,scoop,test,P02,scoop jam from jar using knife
+clips/P02/P02_124_23.mp4,scoop,test,P02,scoop washing powder
+clips/P02/P02_108_69.mp4,scoop,test,P02,scoop one spoon of yeast
+clips/P12/P12_105_6.mp4,scoop,test,P12,scoop up soup into saucepan
+clips/P12/P12_101_442.mp4,scoop,test,P12,scoop out cream cheese from box into saucepan with soup
+clips/P12/P12_103_123.mp4,scoop,test,P12,scoop up trash from sink using paper
+clips/P12/P12_105_58.mp4,scoop,test,P12,scoop up soup into mug from plastic bag
+clips/P12/P12_105_53.mp4,scoop,test,P12,scoop up soup from plastic bag into mug
+clips/P12/P12_104_261.mp4,scoop,test,P12,scoop up sauce into bowl using spoon
+clips/P12/P12_104_57.mp4,scoop,test,P12,scoop up food from sink
+clips/P02/P02_130_43.mp4,scoop,test,P02,scoop biscuit powder from food processor into glass using spoon
+clips/P02/P02_108_83.mp4,scoop,test,P02,scoop one spoon of sugar
+clips/P02/P02_133_15.mp4,scoop,test,P02,scoop yoghurt from pot using spoon
+clips/P02/P02_105_188.mp4,scoop,test,P02,scoop honey
