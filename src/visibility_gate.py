@@ -5,6 +5,7 @@ The --replay path uses only the Python standard library and recorded scores.
 """
 import argparse
 import csv
+import gzip
 import json
 import math
 from collections import defaultdict
@@ -73,7 +74,8 @@ def infer(score_path):
 
 def summarize(score_path):
     groups = defaultdict(dict)
-    with score_path.open(newline="") as stream:
+    opener = gzip.open if score_path.suffix == ".gz" else open
+    with opener(score_path, "rt", encoding="utf-8", newline="") as stream:
         for row in csv.DictReader(stream):
             group = groups[row["model"], row["split"], row["condition"]]
             key = row["path"]
@@ -90,6 +92,9 @@ def summarize(score_path):
             raise ValueError("Validation and test must be nonempty and disjoint.")
         if clean.keys() != reference.keys() or any(clean[k][0] != reference[k][0] for k in clean):
             raise ValueError("Models must be evaluated on identical test images and labels.")
+        reference_val = groups[MODELS[0], "val", "clean"]
+        if validation.keys() != reference_val.keys() or any(validation[k][0] != reference_val[k][0] for k in validation):
+            raise ValueError("Models must use identical validation images and labels.")
         threshold = median(row[2] for row in validation.values())
         conditions = {}
         for condition in CONDITIONS:
@@ -123,7 +128,9 @@ def main():
     parser.add_argument("--results-dir", type=Path, default=Path("results"))
     args = parser.parse_args()
     scores = args.results_dir / "visibility_scores.csv"
-    if not args.replay:
+    if args.replay and not scores.exists():
+        scores = scores.with_suffix(".csv.gz")
+    elif not args.replay:
         infer(scores)
     report = summarize(scores)
     print(json.dumps(report, indent=2, allow_nan=False))
