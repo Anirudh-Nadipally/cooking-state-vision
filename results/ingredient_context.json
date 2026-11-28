@@ -1,0 +1,61 @@
+{
+  "test_images": 802,
+  "metrics": {
+    "vision": {
+      "accepted": 802,
+      "deferred": 0,
+      "correct": 398,
+      "incorrect": 404,
+      "coverage": 1.0,
+      "accepted_accuracy": 0.49625935162094764
+    },
+    "ingredient_only": {
+      "accepted": 802,
+      "deferred": 0,
+      "correct": 208,
+      "incorrect": 594,
+      "coverage": 1.0,
+      "accepted_accuracy": 0.2593516209476309
+    },
+    "ingredient_gate": {
+      "accepted": 636,
+      "deferred": 166,
+      "correct": 398,
+      "incorrect": 238,
+      "coverage": 0.7930174563591023,
+      "accepted_accuracy": 0.6257861635220126
+    },
+    "ingredient_fallback": {
+      "accepted": 802,
+      "deferred": 0,
+      "correct": 442,
+      "incorrect": 360,
+      "coverage": 1.0,
+      "accepted_accuracy": 0.5511221945137157
+    },
+    "confidence_matched": {
+      "accepted": 636,
+      "deferred": 166,
+      "correct": 350,
+      "incorrect": 286,
+      "coverage": 0.7930174563591023,
+      "accepted_accuracy": 0.550314465408805
+    }
+  },
+  "test_ingredient_state_pairs": 154,
+  "pairs_previously_seen": 154,
+  "fallback_repairs": 44,
+  "fallback_regressions": 0,
+  "wrong_tag_sensitivity": {
+    "wrong_tag_gate_coverage": 0.5278400950951128,
+    "wrong_tag_gate_accepted_accuracy": 0.480776889020244,
+    "wrong_tag_fallback_accuracy": 0.27453512399955216,
+    "wrong_tag_fraction_at_fallback_break_even": 0.1983564986995971
+  },
+  "duplicate_manifest_rows_collapsed": 1,
+  "unique_training_paths": 3693,
+  "input_sha256": {
+    "splits.csv": "94614c69b05b0b17fea10f07338f1d8fc29e3df3078deee09074b9980908fb27",
+    "test_predictions_dinov2_vits14.csv": "c3a90eb408b3ade4a3d4c4ad841ddb8be741253145873120bc0b66ef4d656a44"
+  }
+}

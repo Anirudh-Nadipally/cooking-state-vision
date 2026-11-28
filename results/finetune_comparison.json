@@ -1,0 +1,36 @@
+{
+  "test_images": 802,
+  "bootstrap_resamples": 5000,
+  "training_evaluation_correct": 399,
+  "csv_fixes": 94,
+  "csv_regressions": 92,
+  "ranked_csv_comparison": {
+    "802": {
+      "frozen_correct": 398,
+      "tuned_correct": 400,
+      "accepted_by_both": 802,
+      "paired_image_bootstrap_95ci_delta_pp": [
+        -3.24,
+        3.62
+      ]
+    },
+    "401": {
+      "frozen_correct": 260,
+      "tuned_correct": 275,
+      "accepted_by_both": 280,
+      "paired_image_bootstrap_95ci_delta_pp": [
+        -0.5,
+        8.23
+      ]
+    },
+    "200": {
+      "frozen_correct": 154,
+      "tuned_correct": 158,
+      "accepted_by_both": 114,
+      "paired_image_bootstrap_95ci_delta_pp": [
+        -3.5,
+        9.0
+      ]
+    }
+  }
+}

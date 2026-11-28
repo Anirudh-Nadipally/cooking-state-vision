@@ -6,7 +6,7 @@ Compares, on the same participant-disjoint split:
                       linear probe on [mean, std] over time; attentive probe over the frame tokens
 Linear probes: logistic regression, C chosen by 5-fold grouped CV on train (groups = participant),
 since there is no separate val split at this size. Attentive probe: one learnable query,
-single-head cross-attention + linear; fixed recipe (no tuning on test), 5 seeds, mean +- std.
+4-head cross-attention + linear; fixed recipe (no tuning on test), 5 seeds, mean +- std.
 """
 import json, argparse
 import numpy as np, torch, torch.nn as nn
