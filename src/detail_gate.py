@@ -4,6 +4,7 @@ import csv
 import gzip
 import json
 from collections import defaultdict
+import math
 from pathlib import Path
 from statistics import median
 
@@ -58,17 +59,32 @@ def decision(confidence, detail, score_min, detail_min):
 
 def replay(root):
     with gzip.open(root/"image_detail.csv.gz", "rt", newline="") as stream:
-        detail = {(r["split"], r["condition"], r["path"]): float(r["detail"]) for r in csv.DictReader(stream)}
+        detail = {}
+        for row in csv.DictReader(stream):
+            key = (row["split"], row["condition"], row["path"])
+            value = float(row["detail"])
+            if key in detail or not math.isfinite(value) or value < 0:
+                raise ValueError(f"Duplicate row or invalid image detail for {key}")
+            detail[key] = value
     source = root/"visibility_scores.csv"
     if source.exists():
         stream = source.open(newline="")
     else:
         stream = gzip.open(source.with_suffix(".csv.gz"), "rt", newline="")
     by_group = defaultdict(list)
+    visited = {model: set() for model in MODELS}
     with stream:
         for row in csv.DictReader(stream):
             split, cond, path = row["split"], row["condition"], row["path"]
-            by_group[row["model"],split,cond].append((float(row["confidence"]),detail[split,cond,path],row["pred"]==row["label"]))
+            key = (split, cond, path)
+            model = row["model"]
+            confidence = float(row["confidence"])
+            if key in visited[model] or key not in detail or not 0 <= confidence <= 1:
+                raise ValueError(f"Invalid or unpaired prediction for {model}/{key}")
+            visited[model].add(key)
+            by_group[model,split,cond].append((confidence,detail[key],row["pred"]==row["label"]))
+    if any(keys != detail.keys() for keys in visited.values()):
+        raise ValueError("The image-detail and prediction files must cover identical examples.")
     min_detail = float(np.quantile([v for (s,c,_),v in detail.items() if (s,c)==("val","clean")], 0.05))
     result = {"detail_min": min_detail, "quality_quantile": 0.05, "models": {}}
     for model in MODELS:

@@ -12,7 +12,7 @@ from collections import defaultdict
 from pathlib import Path
 from statistics import median
 
-CONDITIONS = ("clean", "dim", "low_detail", "dim_low_detail", "blank")
+CONDITIONS = ("clean", "dim", "detail_56", "motion_15", "low_detail", "dim_low_detail", "blank")
 MODELS = ("frozen", "finetuned")
 FIELDS = ("path", "split", "model", "condition", "label", "pred", "confidence")
 
@@ -24,8 +24,12 @@ def transform(batch, condition):
 
     if condition == "blank":
         return batch.new_zeros(batch.shape)  # exactly the normalization mean
-    if condition in ("low_detail", "dim_low_detail"):
-        small = F.interpolate(batch, size=(28, 28), mode="area")
+    if condition == "motion_15":
+        # Horizontal 15-pixel box filter, with replicated boundaries.
+        return F.avg_pool2d(F.pad(batch,(7,7,0,0),mode="replicate"), (1,15), stride=1)
+    if condition in ("detail_56", "low_detail", "dim_low_detail"):
+        size = 56 if condition == "detail_56" else 28
+        small = F.interpolate(batch, size=(size, size), mode="area")
         batch = F.interpolate(small, size=(224, 224), mode="bilinear", align_corners=False)
     if condition in ("dim", "dim_low_detail"):
         mean, std = (batch.new_tensor(x).view(1, 3, 1, 1) for x in IMAGENET)
