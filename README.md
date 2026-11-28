@@ -2,6 +2,18 @@
 
 Can a cooking robot use a camera to decide when a recipe step is complete? This project tests three parts of that problem: recognizing 12 food states in still images, identifying five cooking actions in video, and running the image classifier on an ARM CPU. The benchmark images are web photos, and the action clips come from head-mounted cameras. Neither dataset measures when to advance a recipe in an overhead pan view.
 
+## Can the model tell when the camera loses detail?
+
+I set each model's confidence threshold on **786 clean validation images**, then kept it fixed across **802 paired test images**. On the fine-tuned model, confidence alone accepted **130 wrong predictions** on the originals and **142** when the same images were dimmed and reduced to 28×28 detail. In 37 cases an accepted, correct prediction became an accepted mistake.
+
+I added a contrast-normalized image-detail check and compared it against a stricter confidence-only rule. Both accepted **372 of 786 clean validation images**. On the dimmed, 28×28 test frames the stricter confidence-only rule kept 83 correct and 130 wrong predictions. The combined rule deferred all 802. With original images, it kept 261 correct and 125 wrong predictions, versus 268 and 122 for confidence alone.
+
+With the same thresholds, the combined rule answered only 28 of 802 images under 15-pixel horizontal blur. Of those, **11 were correct and 17 were wrong**. That makes the detail check worth testing as a signal to capture another frame. Its passing result provides little reassurance under this kind of blur.
+
+![Paired correct, wrong and deferred predictions under fixed validation thresholds](results/figures/visibility_gate.png)
+
+[Method, transfer tests and single-photo command](docs/visibility-gate.md) · [Per-image model scores](results/visibility_scores.csv.gz) · [Image-detail measurements](results/image_detail.csv.gz)
+
 ## What changed after fine-tuning?
 
 I initialized DINOv2-S/14 from a fitted linear head and fine-tuned all layers for 15 epochs on a Tesla T4. The split manifest matched the frozen run byte for byte. Validation accuracy improved, but the selected checkpoint classified only one more image correctly in the training script’s test evaluation. Ranking images by model confidence gave a larger observed difference.
@@ -65,6 +77,9 @@ From the repository root, regenerate the reported comparisons using the committe
 python3 src/ingredient_context.py
 python3 -m pip install numpy
 python3 src/compare_finetune.py
+python3 src/visibility_gate.py --replay
+python3 src/detail_gate.py
+python3 -m unittest discover -s tests
 ```
 
 For training, install `requirements.txt` and follow [the GPU notebook](notebooks/kaggle_t4_full_run.ipynb) for dataset preparation. Check that `data/splits.csv` matches `results/splits.csv` before comparing runs. With the committed frozen head and prepared images:
